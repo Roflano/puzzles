@@ -1,1 +1,1 @@
-# puzzles
+We live in a time of technology, and people are constantly trying to push something new, ultra-unique. Some new activities, ideas for free time. And we just take, take, take… You know, maybe you don’t feel this, but sometimes I want to go back to the old days and, for example, put together puzzles like in childhood. Now I have [jigsaw puzzles online](https://magicpuzzles.net/), not cardboard ones from a box, but the point is the same. You don’t always need something complicated, new, and high-tech to relax.
